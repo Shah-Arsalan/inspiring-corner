@@ -5,7 +5,6 @@ import ProgramsSection from "../components/sections/ProgramsSection";
 import TestimonialsSection from "../components/sections/TestimonialsSection";
 import CTABanner from "../components/sections/CTABanner";
 import { blogPosts } from "../data/content";
-import { Link } from "react-router-dom";
 import SectionHeader from "../components/ui/SectionHeader";
 import Button from "../components/ui/Button";
 

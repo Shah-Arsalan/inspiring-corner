@@ -23,6 +23,7 @@ function ScrollToTop() {
 export default function App() {
   return (
     <Router>
+      <ScrollToTop />
       <PageLayout>
         <Routes>
           <Route path="/" element={<HomePage />} />
